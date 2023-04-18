@@ -1,4 +1,4 @@
-## Article Controller
+
 
 ### Most_common_words()
 This function takes in a paragraph and scans it for the most frequent words or phrases used. It then adds those words or phrases to a list and returns that list.
